@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">RESQ</string>
+    <!-- Hospital Dashboard Strings -->
+    <string name="hospital_welcome">🏥 Hospital Dashboard</string>
+    <string name="loading_stats">📊 Loading statistics...</string>
+
+    <!-- Card Titles -->
+    <string name="new_request">New Request</string>
+    <string name="all_requests">All Requests</string>
+    <string name="emergency">Emergency</string>
+    <string name="find_donors">Find Donors</string>
+    <string name="logout">Logout</string>
+
+    <!-- Card Descriptions -->
+    <string name="post_urgent_need">Post urgent need</string>
+    <string name="browse_all_needs">Browse all needs</string>
+    <string name="critical_needs_only">Critical needs only</string>
+    <string name="browse_donors_list">Browse donors list</string>
+    <string name="view_analytics">View analytics</string>
+    <string name="schedule_donations">Schedule donations</string>
+    <string name="send_alerts">Send alerts</string>
+    <string name="exit_dashboard">Exit dashboard</string>
+
+    <!-- Button Texts -->
+    <string name="btn_add">ADD</string>
+    <string name="btn_view">VIEW</string>
+    <string name="btn_alerts">ALERTS</string>
+    <string name="btn_find">FIND</string>
+    <string name="btn_stats">STATS</string>
+    <string name="btn_schedule">SCHEDULE</string>
+    <string name="btn_notify">NOTIFY</string>
+    <string name="btn_logout">LOGOUT</string>
+
+    <!-- Emojis -->
+    <string name="emoji_add">➕</string>
+    <string name="emoji_list">📋</string>
+    <string name="emoji_siren">🚨</string>
+    <string name="emoji_people">👥</string>
+    <string name="emoji_chart">📊</string>
+    <string name="emoji_calendar">📅</string>
+    <string name="emoji_bell">🔔</string>
+    <string name="emoji_door">🚪</string>
+    <string name="emoji_blood">🩸</string>
+    <string name="emoji_siren_small">🚨</string>
+    <string name="emoji_check">✅</string>
+
+    <!-- Stats Labels -->
+    <string name="total_requests">Total Requests</string>
+    <string name="urgent">Urgent</string>
+    <string name="fulfilled">Fulfilled</string>
+</resources>

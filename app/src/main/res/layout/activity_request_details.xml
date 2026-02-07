@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:color/holo_red_dark"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Blood Request Details"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="5dp"/>
+
+            <TextView
+                android:id="@+id/tvRequestInfo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Request Information"
+                android:textSize="14sp"
+                android:textColor="#FFFFFF"
+                android:alpha="0.9"/>
+        </LinearLayout>
+
+        <!-- Details Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Hospital Name -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hospital Information"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:id="@+id/tvHospitalName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Apollo Hospital"
+                android:textSize="16sp"
+                android:textColor="#666666"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Blood Group -->
+            <TextView
+                android:id="@+id/tvBloodGroup"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Blood Group Needed: O+"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#D32F2F"
+                android:layout_marginBottom="15dp"/>
+
+            <!-- Location -->
+            <TextView
+                android:id="@+id/tvLocation"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📍 Location: Chennai, Tamil Nadu"
+                android:textSize="16sp"
+                android:textColor="#666666"
+                android:layout_marginBottom="10dp"/>
+
+            <!-- Contact -->
+            <TextView
+                android:id="@+id/tvContactNumber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📞 Contact: +91 9876543210"
+                android:textSize="16sp"
+                android:textColor="#666666"
+                android:layout_marginBottom="30dp"/>
+
+            <!-- Action Buttons -->
+            <Button
+                android:id="@+id/btnIWantToHelp"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="❤️ I Want to Help"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@android:color/holo_red_dark"
+                android:layout_marginBottom="15dp"/>
+
+            <Button
+                android:id="@+id/btnCallHospital"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="📞 Call Hospital"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@android:color/holo_green_dark"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
